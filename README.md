@@ -49,6 +49,7 @@ Kept by [Mandarin The Wild](https://mandarinthewild.com), so our own free tools 
 - [Chinese image to text](https://mandarinthewild.com/chinese-image-to-text) (ours): paste or drop a screenshot or a photo of a menu, sign or book page and get its Chinese as text, with pinyin over every word. Read on your device; the picture isn’t uploaded.
 - [Hanzi Writer](https://hanziwriter.org/): an open-source library for stroke animations and quizzes.
 - [Arch Chinese](https://www.archchinese.com/): character worksheets you can print.
+- [Chinese Stroke Order](https://zhongwenbishun.com/): animated stroke order, pinyin, and meanings in the browser; no account required.
 
 ## Dictionaries and pop-up readers
 
